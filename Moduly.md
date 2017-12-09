@@ -1,1 +1,1 @@
-TODO
+Každá škola/instituce může mít popsané jiné moduly. Je proto možné, že tu nějaké chybí a uvítám další příspěvky. V URL je vždy název modulu malými písmeny bez diakritiky. Pro získání dostupných modulů je možné použít všude dostupný modul [Login](https://github.com/JosefKuchar/bakalari-api/wiki/Modul-Login).

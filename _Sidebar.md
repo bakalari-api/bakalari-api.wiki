@@ -1,3 +1,4 @@
+* [Dokumentace API](https://github.com/JosefKuchar/bakalari-api/wiki/)
 * [Moduly](https://github.com/JosefKuchar/bakalari-api/wiki/Moduly)
   * [Login](https://github.com/JosefKuchar/bakalari-api/wiki/Modul-Login)
   * [Známky](https://github.com/JosefKuchar/bakalari-api/wiki/Modul-Známky)

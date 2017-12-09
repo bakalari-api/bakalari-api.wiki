@@ -1,5 +1,5 @@
 * [Dokumentace API](https://github.com/JosefKuchar/bakalari-api/wiki/)
-* [Vypočítání-Tokenu](https://github.com/JosefKuchar/bakalari-api/wiki/Vypočítání-Tokenu)
+* [Vypočítání Tokenu](https://github.com/JosefKuchar/bakalari-api/wiki/Vypočítání-Tokenu)
 * [Moduly](https://github.com/JosefKuchar/bakalari-api/wiki/Moduly)
   * [Login](https://github.com/JosefKuchar/bakalari-api/wiki/Modul-Login)
   * [Známky](https://github.com/JosefKuchar/bakalari-api/wiki/Modul-Známky)

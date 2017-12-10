@@ -21,4 +21,3 @@
     <result>01</result>
 </results>
 ```
-</xs:schema>

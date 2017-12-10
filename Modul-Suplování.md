@@ -1,1 +1,1 @@
-TODO
+Suplování ve specifikovaném týdnu

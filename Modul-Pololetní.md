@@ -1,1 +1,1 @@
-TODO
+Známky na vysvědčení

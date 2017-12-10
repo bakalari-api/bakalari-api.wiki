@@ -1,1 +1,1 @@
-TODO
+Známky ze všech předmětů

@@ -1,1 +1,1 @@
-TODO
+Počet promeškaných hodin na jednotlivých předmětech

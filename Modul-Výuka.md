@@ -1,1 +1,1 @@
-TODO
+//FIXME: K tomuto modulu nemám přístup

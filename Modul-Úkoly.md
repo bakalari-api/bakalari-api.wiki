@@ -1,3 +1,3 @@
 Úkoly
 
-//TODO: K tomuto modulu pravděpodobně nemám plný přístup, proto se může skutečné XML lišit
+//TODO: K tomuto modulu nemám přístup, proto se může skutečné XML lišit

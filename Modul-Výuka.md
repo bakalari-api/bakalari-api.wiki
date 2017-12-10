@@ -1,1 +1,1 @@
-//FIXME: K tomuto modulu nemám přístup
+//FIXME: K tomuto modulu nemám přístup, možná vůbec neexistuje

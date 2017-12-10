@@ -1,1 +1,1 @@
-TODO
+Reprezentace vah známek ve formě písmen

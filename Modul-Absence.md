@@ -1,5 +1,7 @@
 Počet promeškaných hodin na jednotlivých předmětech
-
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

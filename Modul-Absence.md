@@ -1,7 +1,7 @@
 Počet promeškaných hodin na jednotlivých předmětech
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `absence` Příklad: `https://www.example.com/login.aspx?hx=token&pm=absence`
+# Další parametry
 # XML
 ## Příklad
 ```xml

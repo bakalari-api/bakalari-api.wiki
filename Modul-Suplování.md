@@ -1,4 +1,7 @@
 Suplování ve specifikovaném týdnu
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

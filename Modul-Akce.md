@@ -1,7 +1,7 @@
 Akce institutu
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `akce` Příklad: `https://www.example.com/login.aspx?hx=token&pm=akce`
+# Další parametry
 # XML
 //FIXME: K tomuto modulu nemám přístup, proto se může skutečné XML lišit
 ## Příklad

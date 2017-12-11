@@ -1,4 +1,7 @@
 Rozvrh
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

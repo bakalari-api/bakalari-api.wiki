@@ -1,7 +1,7 @@
 Suplování ve specifikovaném týdnu
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `suplovani` Příklad: `https://www.example.com/login.aspx?hx=token&pm=suplovani`
+# Další parametry
 # XML
 ## Příklad
 ```xml

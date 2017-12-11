@@ -1,5 +1,7 @@
 Známky na vysvědčení
-
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

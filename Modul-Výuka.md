@@ -1,4 +1,4 @@
 //FIXME: K tomuto modulu nemám přístup, možná vůbec neexistuje
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `vyuka` Příklad: `https://www.example.com/login.aspx?hx=token&pm=vyuka`
+# Další parametry

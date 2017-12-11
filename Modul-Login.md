@@ -1,4 +1,5 @@
 Informace o uživateli + seznam dostupných modulů
+# Parametry
 # XML
 ## Příklad
 ```xml

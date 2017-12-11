@@ -1,7 +1,7 @@
 Předměty
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `predmety` Příklad: `https://www.example.com/login.aspx?hx=token&pm=predmety`
+# Další parametry
 # XML
 ## Příklad
 ```xml

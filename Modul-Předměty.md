@@ -1,5 +1,7 @@
 Předměty
-
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

@@ -1,5 +1,7 @@
 Známky ze všech předmětů
-
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

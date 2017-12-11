@@ -1,7 +1,7 @@
 Reprezentace vah známek ve formě písmen
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `predvidac` Příklad: `https://www.example.com/login.aspx?hx=token&pm=predvidac`
+# Další parametry
 # XML
 ## Příklad
 ```xml

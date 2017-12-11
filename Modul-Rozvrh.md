@@ -1,7 +1,7 @@
 Rozvrh
-# Parametry
-## Povinné
-## Nepovinné
+
+Název modulu v URL: `rozvrh` Příklad: `https://www.example.com/login.aspx?hx=token&pm=rozvrh`
+# Další parametry
 # XML
 ## Příklad
 ```xml

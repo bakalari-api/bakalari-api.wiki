@@ -1,5 +1,7 @@
 Informace o uživateli + seznam dostupných modulů
 # Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

@@ -1,7 +1,6 @@
 Úkoly
-# Parametry
-## Povinné
-## Nepovinné
+Název modulu v URL: `ukoly` Příklad: `https://www.example.com/login.aspx?hx=token&pm=ukoly`
+# Další parametry
 # XML
 //FIXME: K tomuto modulu nemám přístup, proto se může skutečné XML lišit
 ## Příklad

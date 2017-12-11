@@ -1,5 +1,7 @@
 Reprezentace vah známek ve formě písmen
-
+# Parametry
+## Povinné
+## Nepovinné
 # XML
 ## Příklad
 ```xml

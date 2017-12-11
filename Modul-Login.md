@@ -1,6 +1,6 @@
 Informace o uživateli + seznam dostupných modulů
 
-Název modulu v parametru URL: `login` Příklad: https://www.example.com/login.aspx?hx=token&pm=login
+Název modulu v parametru URL: `login` Příklad: `https://www.example.com/login.aspx?hx=token&pm=login`
 # Parametry
 ## Povinné
 ## Nepovinné

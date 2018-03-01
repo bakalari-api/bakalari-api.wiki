@@ -3,7 +3,9 @@ Rozvrh
 Název modulu v URL: `rozvrh` Příklad: `https://www.example.com/login.aspx?hx=token&pm=rozvrh`
 # Další parametry
 ## pmd
-Datum které udává týden, je doporučeno předávát jen pondělí. Formát YYYYMMDD. Příklad: `?pmd=20180305`
+Datum které udává týden, je doporučeno předávát jen pondělí.
+Formát YYYYMMDD
+Příklad: `?pmd=20180305`
 # XML
 ## Příklad
 ```xml

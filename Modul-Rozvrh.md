@@ -9,6 +9,7 @@ Formát YYYYMMDD
 
 Příklad: `?pmd=20180305`
 
+
 Je také možné získat stálý rozvrh pomocí hodnoty `perm`
 
 Příklad: `?pmd=perm`

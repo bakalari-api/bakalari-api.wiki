@@ -25,7 +25,7 @@ Heslo je zahashováno pomocí SHA-512 ve formátu base64. Osoleno je následovn�
 Příklad: Heslo je "tajneheslo" => `SHA512(KWKGGR10NRtajneheslo)` => `v+X97lAKBbTUNOMtN1EcZho+qLJh97vlIyr8T+PvqLsLDLLTeqwc45EsIuMwas7ZOo14dE/yu1G8fycZYXL6yQ==`
 
 # Vypočítání tokenu
-Token je string zahashovaný pomocí SHA-512 v upraveném formátu base64, který je vysvětlen později. String před hashováním vypadá následovně: `*login* + jméno uživatele + "*pwd* + zahashovaného hesla + "*sgn*ANDR" + data ve formátu YYYYMMDD`. Tento string normálně zahashujeme funkcí SHA-512 ve formátu base64, ve kterém ale nahradíme některé znaky:
+Token je string zahashovaný pomocí SHA-512 v upraveném formátu base64, který je vysvětlen později. String před hashováním vypadá následovně: `*login* + jméno uživatele + *pwd* + zahashovaného hesla + *sgn*ANDR + data ve formátu YYYYMMDD`. Tento string normálně zahashujeme funkcí SHA-512 ve formátu base64, ve kterém ale nahradíme některé znaky:
 ```
 \ => _
 / => _
